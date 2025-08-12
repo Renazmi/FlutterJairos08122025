@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "510116170637",
+    "project_id": "jairosibeapp",
+    "storage_bucket": "jairosibeapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510116170637:android:1479abaca062e671c28bc4",
+        "android_client_info": {
+          "package_name": "com.example.jairoibe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwG6nfrkN9F6tOt8ZDo186D007nU0DoGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510116170637:android:010dc105abfddacec28bc4",
+        "android_client_info": {
+          "package_name": "example.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwG6nfrkN9F6tOt8ZDo186D007nU0DoGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
